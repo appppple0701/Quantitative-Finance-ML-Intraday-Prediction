@@ -1,0 +1,32 @@
+# 白名單：預設全部忽略，只放行下面列出的檔案。
+# 競賽資料受保密協定限制，資料、特徵表、任何由資料算出的結果與模型檔都不上傳。
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/common.py
+!/evaluate.py
+!/extra_check.py
+!/import_scores.py
+!/make_live_features.py
+!/run_*.py
+
+!/Baseline/
+/Baseline/*
+!/Baseline/*.py
+
+!/V5/
+/V5/*
+!/V5/*.py
+
+!/kernel_ridge/
+/kernel_ridge/*
+!/kernel_ridge/v24_k.py
+
+!/docs/
+/docs/*
+!/docs/實驗設定.md
+!/docs/特徵.md
+!/docs/figures/
+/docs/figures/*
+!/docs/figures/fig1_M5.png

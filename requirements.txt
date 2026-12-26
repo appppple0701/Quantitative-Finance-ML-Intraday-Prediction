@@ -1,0 +1,14 @@
+# 重新評估使用 Python 3.14.6
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+pyarrow
+# GPU 版：pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+
+# 抓取外部資料時才需要
+requests>=2.31
+yfinance>=0.2.50
+lxml>=5.0
